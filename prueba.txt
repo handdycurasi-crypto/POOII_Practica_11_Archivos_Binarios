@@ -1,0 +1,3 @@
+Este es un archivo de prueba.
+Se usa para probar el programa de salida a impresora.
+Practica 11 - Archivos Binarios.
